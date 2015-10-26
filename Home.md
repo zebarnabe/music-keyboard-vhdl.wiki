@@ -4,7 +4,7 @@ Let's try to make it as generic as possible, for now, Casio SA-10 and a Nexys 2 
 
 Some key concepts:
 * [Keyboard Schematics](https://github.com/zebarnabe/music-keyboard-vhdl/wiki/Keyboard-schematics)
-* Audio Synthesis
+* [Audio Synthesis](https://github.com/zebarnabe/music-keyboard-vhdl/wiki/Audio-Synthesis)
 * MIDI output
 
 References:  
