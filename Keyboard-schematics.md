@@ -15,7 +15,8 @@ There are 4 input wires, each will activate blocks of 8 keys from left to right 
     white - output 6  
     white - output 7  
 
-Block 1, input 1 high:  
+Block 1, input 1 high:
+
     F3  - output 1  
     F3# - output 2  
     G3  - output 3  
