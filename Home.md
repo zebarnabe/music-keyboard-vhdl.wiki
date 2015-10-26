@@ -1,0 +1,8 @@
+Welcome to the music-keyboard-vhdl wiki!
+
+Let's try to make it as generic as possible, for now, Casio SA-10 and a Nexys 2 with Xilinx Spartan 3E 1200K it is.
+
+Some key concepts:
+Keyboard schematics
+Audio Synthesis
+MIDI output
