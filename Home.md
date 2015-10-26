@@ -8,5 +8,4 @@ Some key concepts:
 * MIDI output
 
 References:
-
 [Nexys2 FGPA Board On Linux](http://www.mikekohn.net/micro/nexys2_fpga_on_linux.php)
