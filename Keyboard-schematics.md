@@ -1,4 +1,4 @@
-Casio SA-10
+#Casio SA-10
 
 There are 4 input wires, each will activate blocks of 8 keys from left to right when high, outputs will return high when key is pressed.
 
