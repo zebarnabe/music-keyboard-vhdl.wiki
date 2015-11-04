@@ -5,5 +5,5 @@ There are several terms in the synthesize of audio, this page serves as glossary
 * Additive Synthesis
 * Waveforms
 * ADSR envelope (Attack, Decay, Sustain, Release)
-* VFO (low frequency oscillator) 
+* LFO (low frequency oscillator) 
 * Chords/Arpeggios
